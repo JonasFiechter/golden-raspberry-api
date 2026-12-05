@@ -14,9 +14,9 @@ To modify the path, file name or even the `CSV_DELIMETER`:
 Create your own `.env` file based on the default `.env.dist` one, where you can find some variables to customize:
 
 ```bash
-DATA_DIR="/dist"
-DATA_FILENAME="movie_list.csv"
-CSV_DELIMITER=";"
+DATA_DIR=dist
+DATA_FILENAME=movie_list.csv
+CSV_DELIMITER=;
 ```
 
 ### Run with Docker (gunicorn)
