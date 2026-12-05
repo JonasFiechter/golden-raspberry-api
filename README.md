@@ -19,7 +19,7 @@ DATA_FILENAME=movie_list.csv
 CSV_DELIMITER=;
 ```
 
-### Run with Docker (gunicorn)
+## **Run with Docker** (gunicorn)
 For that you can type
 ```bash
 docker build -t golden-raspberry-api .
@@ -40,9 +40,9 @@ As the lasst command is detached, you can follow up the logs if you want:
 docker logs -f golden-raspberry-api
 ```
 
-### Run with Flask (Recommended for development)
+## **Run with Flask** (Recommended for development)
 
-#### Linux users 
+## Linux users 
 If you are a Linux user, first install the dependencies.
 
 Ensure install and startup scripts are enabled for execution
@@ -61,7 +61,7 @@ And finally start (notice that this runs with the debug flag):
 ./startup.sh
 ```
 
-#### Windows users
+## Windows users
 For Windows users the setup is almost the same
 
 Start the environment
@@ -82,6 +82,11 @@ venv\Scripts\Activate.ps1
 Install the requirements
 ```bat
 pip install -r requirements.txt
+```
+
+Read your `.env` variables
+```bat
+for /f "usebackq tokens=1,* delims==" %A in (".env") do set "%A=%B"
 ```
 
 And finally start (notice that this runs with the debug flag):
