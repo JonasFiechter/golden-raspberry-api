@@ -1,5 +1,10 @@
+#!/usr/bin/env bash
+set -e
+
 # Activate virtual environment
-source "$VENV_DIR/bin/activate"
+source "venv/bin/activate"
+
+export $(grep -v '^#' .env | xargs)
 
 # Run
-flask --app main run --debug
+flask --app main run -p 8000 --debug
